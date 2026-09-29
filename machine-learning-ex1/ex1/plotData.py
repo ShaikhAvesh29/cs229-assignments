@@ -2,6 +2,13 @@ import matplotlib.pyplot as plt
 
 
 def plot_data(x, y):
+
+
+    plt.xlabel(" population")
+    plt.ylabel{"revenue data")
+    plt.scatter(x,y , marker = "x" )           
+
+               
     # ===================== Your Code Here =====================
     # Instructions : Plot the training data into a figure using the matplotlib.pyplot
     #                using the "plt.scatter" function. Set the axis labels using
