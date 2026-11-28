@@ -13,6 +13,8 @@ def predict(theta, X):
     #                your learned logistic regression parameters.
     #                You should set p to a 1D-array of 0's and 1's
     #
+    probs = (sigmoid(X@theta)) 
+    p = (probs >= 0.5).astype(int)
 
 
     # ===========================================================
